@@ -1,5 +1,5 @@
 // Connect the React frontend to the hosted PHP backend.
-const API = "https://kapitbahayhoa-visitacion.ethiodeploy.app";
+const API = "/api";
 
 export async function apiRequest(endpoint, options = {}) {
   let response;
