@@ -1,0 +1,3 @@
+$kind: collection
+name: IT304 Project API
+description: Endpoints of the PHP API in the api folder. Use the Local XAMPP environment. Protected endpoints accept a Bearer token that is a user id (see _auth.php).

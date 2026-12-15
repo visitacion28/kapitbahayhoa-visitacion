@@ -1,0 +1,12 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/notes.php'
+order: 2000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "My first note"
+    }

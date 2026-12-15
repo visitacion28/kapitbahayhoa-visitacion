@@ -1,0 +1,9 @@
+name: Local XAMPP
+values:
+  - key: base_url
+    value: 'http://localhost/it304-3c-visitacion-kylle-froi/api'
+    enabled: true
+  - key: user_id
+    value: '1'
+    enabled: true
+    type: secret

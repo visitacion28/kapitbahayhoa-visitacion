@@ -1,0 +1,95 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #172033;
+  background: #f4f6fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f4f6fa;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button {
+  transition: 0.2s ease;
+}
+
+button:hover {
+  filter: brightness(0.94);
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #3157a4 !important;
+  box-shadow: 0 0 0 3px rgba(49, 87, 164, 0.12);
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.5px;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th {
+  background: #f5f7fb;
+  color: #596579;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 15px !important;
+  white-space: nowrap;
+}
+
+td {
+  padding: 15px !important;
+  border-bottom: 1px solid #edf0f5;
+  color: #344054;
+  font-size: 13px;
+}
+
+tbody tr:hover {
+  background: #f8faff;
+}
+
+@media (max-width: 700px) {
+  header {
+    align-items: flex-start !important;
+  }
+
+  nav {
+    gap: 7px !important;
+  }
+
+  nav button {
+    flex: 1 1 auto;
+  }
+
+  main {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+  }
+
+  form[style] {
+    padding: 18px !important;
+  }
+
+  table {
+    min-width: 750px;
+  }
+}

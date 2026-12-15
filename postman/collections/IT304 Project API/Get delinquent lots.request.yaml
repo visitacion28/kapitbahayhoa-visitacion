@@ -1,0 +1,11 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/balance.php?type=delinquent'
+order: 7000
+queryParams:
+  - key: type
+    value: delinquent
+auth:
+  type: bearer
+  credentials:
+    token: '{{user_id}}'

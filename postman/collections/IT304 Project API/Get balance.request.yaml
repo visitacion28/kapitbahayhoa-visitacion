@@ -1,0 +1,11 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/balance.php?type=balance'
+order: 6000
+queryParams:
+  - key: type
+    value: balance
+auth:
+  type: bearer
+  credentials:
+    token: '{{user_id}}'

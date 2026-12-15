@@ -1,0 +1,4 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/payments.php'
+order: 5000
