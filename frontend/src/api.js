@@ -1,12 +1,5 @@
-// One place for all calls to your PHP API.
-// ALWAYS use relative paths that start with /api/ so the same code works:
-//   - locally   (Vite forwards /api to XAMPP, see vite.config.js)
-//   - staging   (https://<you>-dev.aws-deployhost.online/api/...)
-//   - production(https://<you>.aws-deployhost.online/api/...)
-// Never hard-code http://localhost/... in your React code.
-
-
-const API = "/api";
+// Connect the React frontend to the hosted PHP backend.
+const API = "https://kapitbahayhoa-visitacion.ethiodeploy.app";
 
 export async function apiRequest(endpoint, options = {}) {
   let response;
@@ -22,7 +15,7 @@ export async function apiRequest(endpoint, options = {}) {
     });
   } catch (error) {
     throw new Error(
-      "Cannot connect to the PHP API. Check Apache and your Vite proxy."
+      "Cannot connect to the KapitbahayHOA backend. Please check your internet connection."
     );
   }
 
